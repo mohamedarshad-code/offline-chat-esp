@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>WhatsApp - Offline Chat (Dev)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="setup-overlay">
+    <div class="setup-card">
+        <h2>Welcome</h2>
+        <p style="font-size: 0.85rem; color: var(--wa-text-muted); margin-bottom: 20px;">
+            Standalone development version. Requires a running backend for full functionality.
+        </p>
+        <input type="text" id="username-input" placeholder="Enter your name" maxlength="20">
+        <button onclick="setUserName()">Start Chatting</button>
+    </div>
+</div>
+
+<div id="sidebar">
+    <div class="sidebar-header">
+        <div class="avatar" id="my-avatar">U</div>
+        <div class="header-icons">
+            <span>⭕</span>
+            <span>💬</span>
+            <span>⋮</span>
+        </div>
+    </div>
+    <div class="search-container">
+        <div class="search-bar">
+            <span>🔍</span>
+            <input type="text" placeholder="Search or start a new chat">
+        </div>
+    </div>
+    <div class="filter-buttons">
+        <div class="filter-btn active">All</div>
+        <div class="filter-btn">Unread</div>
+        <div class="filter-btn">Groups</div>
+    </div>
+    <div class="chat-list">
+        <div class="chat-item">
+            <div class="avatar">G</div>
+            <div class="chat-info">
+                <div class="chat-top">
+                    <span class="chat-name">Global Chat</span>
+                    <span class="chat-time">Now</span>
+                </div>
+                <div class="chat-msg">Syncing messages from mesh...</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="main-chat">
+    <div class="chat-header">
+        <div class="contact-info">
+            <div class="avatar">G</div>
+            <div>
+                <div class="contact-name">Global Chat</div>
+                <div class="contact-status" id="conn-status">Checking signal...</div>
+            </div>
+        </div>
+        <div class="header-icons">
+            <span>📞</span>
+            <span>🔍</span>
+            <span>⋮</span>
+        </div>
+    </div>
+
+    <div id="chat-area"></div>
+
+    <div class="input-container">
+        <span class="icon-btn">😊</span>
+        <span class="icon-btn">📎</span>
+        <div class="message-input-wrapper">
+            <textarea id="message" placeholder="Type a message" rows="1"></textarea>
+        </div>
+        <span class="icon-btn" id="send-btn">➔</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

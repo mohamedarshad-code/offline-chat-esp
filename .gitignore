@@ -1,0 +1,17 @@
+# PlatformIO
+.pio
+.vscode/
+
+# Build artifacts
+*.o
+*.elf
+*.bin
+*.hex
+
+# Environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
